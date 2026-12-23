@@ -1,0 +1,1 @@
+print("python works and we officially started week 1!")
