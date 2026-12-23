@@ -1,4 +1,4 @@
-# Sports & Media Quality of Earnings (QoE) Pipeline
+# Automated Quality of Earnings (QoE) Pipeline — SQLite, Python & Excel
 
 Automated **SQLite + Python (`pandas` & `openpyxl`)** pipeline that modernizes a manual FY2023–FY2025 Excel QoE analysis for **BATRA**, **MSGE**, and **TKO** using SEC Form 10-K filings.
 
